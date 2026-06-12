@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 32" width="48" height="32">
+  <rect x="0.5" y="2.5" width="20" height="27" fill="none" stroke="#c47f3a" stroke-width="1.5"/>
+  <rect x="23.5" y="2.5" width="20" height="27" fill="none" stroke="#0a0a0a" stroke-width="1.5"/>
+  <text x="5" y="23" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="18" font-weight="500" fill="#c47f3a">J</text>
+  <text x="28" y="23" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="18" font-weight="500" fill="#0a0a0a">F</text>
+</svg>

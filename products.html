@@ -23,53 +23,14 @@
     <header class="site-header" data-site-header></header>
 
     <main>
-      <section class="page-hero section">
-        <div class="page-hero-grid">
-          <div class="page-copy reveal">
-            <p class="eyebrow" data-i18n="pages.products.heroEyebrow">Products</p>
-            <h1 data-i18n="pages.products.heroTitle">Packaging families organized for faster review and selection.</h1>
-            <p class="page-intro" data-i18n="pages.products.heroIntro">
-              Browse bottles, tubes, jars, and specialty formats, then open each family for applications, customization options, and project notes.
-            </p>
-          </div>
-          <div class="page-card reveal">
-            <div class="stat-box">
-              <strong>13</strong>
-              <span data-i18n="pages.products.stat1Label">Packaging families</span>
-            </div>
-            <div class="stat-box">
-              <strong>83+</strong>
-              <span data-i18n="pages.products.stat2Label">Reference styles</span>
-            </div>
-            <div class="stat-box">
-              <strong data-i18n="pages.products.stat3Value">4 groups</strong>
-              <span data-i18n="pages.products.stat3Label">Bottle, tube, jar, specialty</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section class="section">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="pages.products.filtersEyebrow">Family filters</p>
-          <h2 data-i18n="pages.products.filtersTitle">Browse bottles, tubes, jars, and specialty formats.</h2>
-        </div>
-        <div class="filter-bar reveal" role="tablist" aria-label="Product family filters" data-i18n="pages.products.filtersAria" data-i18n-attr="aria-label">
-          <button class="filter-button is-active" type="button" data-filter="all" data-i18n="pages.products.filterAll">All</button>
-          <button class="filter-button" type="button" data-filter="bottle" data-i18n="pages.products.filterBottle">Bottles</button>
-          <button class="filter-button" type="button" data-filter="tube" data-i18n="pages.products.filterTube">Tubes</button>
-          <button class="filter-button" type="button" data-filter="jar" data-i18n="pages.products.filterJar">Jars</button>
-          <button class="filter-button" type="button" data-filter="specialty" data-i18n="pages.products.filterSpecialty">Specialty</button>
+        <div class="catalog-toolbar reveal">
+          <label class="catalog-select" for="product-type-select">
+            <span>Product family</span>
+            <select id="product-type-select" data-product-type-select></select>
+          </label>
         </div>
         <div class="product-grid" id="family-grid"></div>
-      </section>
-
-      <section class="section">
-        <div class="section-heading reveal">
-          <p class="eyebrow" data-i18n="pages.products.referenceEyebrow">Reference selection</p>
-          <h2 data-i18n="pages.products.referenceTitle">Representative items for quick review and shortlist discussions.</h2>
-        </div>
-        <div class="reference-grid" id="reference-grid"></div>
       </section>
 
       <section class="section">
